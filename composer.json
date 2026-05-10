@@ -1,0 +1,25 @@
+{
+    "name": "xoopress/xpgdprcookies",
+    "description": "GDPR Cookies module for XooPress - integrates Tarte au Citron cookie consent manager to help site administrators follow GDPR requirements regarding user tracking and integration of third party content.",
+    "type": "xoopress-module",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "XooPress Community"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "xoopress/core": ">=1.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "XPGdprCookies\\": ""
+        }
+    },
+    "extra": {
+        "xoopress": {
+            "module": true
+        }
+    }
+}
